@@ -1,0 +1,30 @@
+/* css/index.css */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  background-color: #f0f0f0; /* optional styling */
+  padding: 10px;
+}
+
+#main {
+  flex: 1;          /* fills remaining vertical space */
+  width: 100%;      /* fills horizontal space */
+  background-color: lightblue; /* for demo */
+}
+
+.footer {
+  height: 50px;      /* fixed footer height */
+  width: 100%;
+  background-color: red;
+  text-align: center;
+  line-height: 50px; /* vertically center text */
+  color: white;
+}
